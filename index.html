@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WINTER FM — 나의 겨울 플레이리스트</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true">
+</div>
+<header>
+<strong>◉ WINTER FM<span style="color:var(--accent)">.</span>
+</strong>
+<small>VOL. 01 — WINTER 2026</small>
+</header>
+<main>
+<div class="hero">
+<div class="tag">INDEPENDENT MUSIC CURATION / 001</div>
+<h1>Soundtrack<br>to <em>snow.</em>
+</h1>
+<p>당신의 겨울에는 어떤 음악이 흐르나요? 지금의 감정과 취향을 담은 다섯 곡을 만나보세요.</p>
+<div class="hero-index">01 — 05 / THE WINTER COLLECTION</div>
+</div>
+<div id="quiz">
+<div class="progress">
+<small>YOUR PREFERENCES</small>
+<div class="rail" role="progressbar" aria-label="선택 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+<i>
+</i>
+</div>
+<small id="percent">0%</small>
+</div>
+<section>
+<div class="tag">01 / MOOD</div>
+<h2>오늘 기분은 어떤가요?</h2>
+<div class="choices" id="mood">
+</div>
+</section>
+<section>
+<div class="tag">02 / GENRE</div>
+<h2>어떤 음악을 듣고 싶나요?</h2>
+<div class="choices" id="genre">
+</div>
+</section>
+<section>
+<div class="tag">03 / THEME</div>
+<h2>어떤 겨울을 꿈꾸나요?</h2>
+<div class="choices" id="theme">
+</div>
+</section>
+<button class="primary" id="generate" disabled>나만의 플레이리스트 만들기 →</button>
+</div>
+<section id="result" hidden tabindex="-1">
+<div class="result-head">
+<div class="tag">CURATED FOR YOU / 05 TRACKS</div>
+<h2 id="resultTitle">
+</h2>
+<p id="summary" class="muted">
+</p>
+</div>
+<div id="tracks">
+</div>
+<button id="copy" class="copy">플레이리스트 복사하기 ↗</button>
+<p id="copyStatus" role="status">
+</p>
+<button class="primary" id="reset">다시 추천받기 ↗</button>
+</section>
+</main>
+<footer>WINTER FM / INDEPENDENT WINTER CURATION · 2026<br>음악 추천 콘텐츠 · 음원 재생 미지원 · 곡 검색 시 YouTube로 이동<br>
+<span class="photo-credit">Photography: <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a> · 테마 이미지 (앨범 표지 아님)</span>
+<p class="photo-credit">Photography: <a href="https://unsplash.com/photos/bOMXuzwj14M" target="_blank" rel="noopener noreferrer">Christoph Nolte</a> · <a href="https://unsplash.com/photos/1ZLaH1CWMzU" target="_blank" rel="noopener noreferrer">Fajar Al Hadi</a> · <a href="https://unsplash.com/photos/mh64t7h6Rrw" target="_blank" rel="noopener noreferrer">Ksenia Obukhova</a> · <a href="https://unsplash.com/photos/XT0RGfma6F8" target="_blank" rel="noopener noreferrer">Isaac Wolf</a> · <a href="https://unsplash.com/photos/Z8gSyHq9pdI" target="_blank" rel="noopener noreferrer">Hanna Lazar</a> · <a href="https://unsplash.com/photos/V9IXGbmdTUA" target="_blank" rel="noopener noreferrer">Stefan Szankowski</a> / Unsplash</p>
+<p class="photo-credit">MOOD / GENRE: 사용자 제공 이미지 · 출처 및 이용 허락 확인 필요</p>
+</footer>
+<script src="js/script.js">
+</script>
+</body>
+</html>
